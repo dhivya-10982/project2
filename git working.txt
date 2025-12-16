@@ -1,0 +1,17 @@
+ 1)    git config --global user.name "Dhivya Dharshini"
+
+ 2)    git config --global user.email "dhivyadaisysh@gmail.com"
+
+ 3) create an file ".gitignore" extension
+
+ 4) git add .
+ 
+ 5)  git commit -m "Initial commit"
+
+ 6) and some changes must be displayed that confirms that the git is working properly
+
+ 7)  git branch -M main
+ 
+ 8) git remote add origin https:// { the repository name until the project name}
+
+ 9) git push -u origin main
